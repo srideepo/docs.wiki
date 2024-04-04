@@ -3,3 +3,6 @@
 **Ubuntu:** 22.04.3 LTS (jammy)  
 **Python:** 3.10.12  
 **Docker:** 25.0.3  
+**IDE:** Visual Studio code
+
+https://learn.microsoft.com/en-us/azure/azure-functions/functions-run-local
