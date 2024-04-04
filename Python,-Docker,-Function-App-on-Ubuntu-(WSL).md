@@ -5,4 +5,6 @@
 **Docker:** 25.0.3  
 **IDE:** Visual Studio code
 
-https://learn.microsoft.com/en-us/azure/azure-functions/functions-run-local
+**Install Azure Function Core tools in Ubuntu**
+https://learn.microsoft.com/en-us/azure/azure-functions/functions-run-local  
+`func --version` 4.0.5530  
