@@ -8,3 +8,6 @@
 **Install Azure Function Core tools in Ubuntu**  
 https://learn.microsoft.com/en-us/azure/azure-functions/functions-run-local  
 `func --version` 4.0.5530  
+
+**Install virtualenv in Ubuntu**  
+https://medium.com/@AgnesMbiti/creating-a-python-virtual-environment-on-ubuntu-22-04-5efc173ce655
